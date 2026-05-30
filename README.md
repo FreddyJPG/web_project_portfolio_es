@@ -19,3 +19,4 @@ Posicionamiento Absoluto: Uso de posicionamiento absoluto para superponer capas 
 Enlace al proyecto
 https://github.com/FreddyJPG/web_project_portfolio_es
 Enlace a GitHub Pages
+https://freddyjpg.github.io/web_project_portfolio_es/
