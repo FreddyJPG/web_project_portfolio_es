@@ -6,7 +6,7 @@ Un sitio web de portafolio personal responsivo desarrollado como parte del Sprin
 
 Tecnologías y técnicas utilizadas
 
-HTML5: Uso de etiquetas semánticas (<header>, <main>, <section>, <footer>) para estructurar el contenido adecuadamente.
+HTML5: Uso de etiquetas semánticas para estructurar el contenido adecuadamente.
 
 CSS3: Estilos aplicados utilizando variables personalizadas, Flexbox y Grid Layout para el posicionamiento estructurado sin depender de márgenes negativos.
 
